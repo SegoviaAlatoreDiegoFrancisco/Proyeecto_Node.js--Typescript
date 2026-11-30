@@ -1,0 +1,17 @@
+{
+  "name": "practica",
+  "version": "1.0.0",
+  "description": "Creación de proyecto Node.js con typescript, desde cero. Para familizarise con el flujo de trabajao de desarrollo con TypeScript.",
+  "license": "ISC",
+  "author": "Diego Francisco Segovia",
+  "type": "commonjs",
+  "main": "dist/app.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/app.js",
+    "check": "tsc --noEmit -p tsconfig.json"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  }
+}
